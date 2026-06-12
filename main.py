@@ -37,6 +37,9 @@ print(tupla)
 print(diccionario)
 print(conjunto) 
 
+def resta(a,b):
+    return a - b
+
 
 
 
